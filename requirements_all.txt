@@ -833,7 +833,7 @@ pilight==0.1.1
 # homeassistant.components.proxy
 # homeassistant.components.qrcode
 # homeassistant.components.tensorflow
-pillow==5.4.1
+pillow==10.0.1
 
 # homeassistant.components.dominos
 pizzapi==0.0.3
